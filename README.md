@@ -6,12 +6,12 @@
 
 **Windows 版 Antigravity 快捷文件与链接右键卡片插件**
 
-[![Version](https://img.shields.io/badge/Version-v1.1.1-2563EB?style=flat-square)](https://github.com/xiyanzb/antigravity-quick-link-menu/releases)
+[![Version](https://img.shields.io/badge/Version-v1.2.0-2563EB?style=flat-square)](https://github.com/xiyanzb/antigravity-quick-link-menu/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0EA5E9?style=flat-square)](#环境要求)
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-16A34A?style=flat-square)](https://nodejs.org/)
 [![Antigravity](https://img.shields.io/badge/Antigravity-Plugin%20%2B%20MCP%20App-6366F1?style=flat-square)](#快速安装)
 
-[下载最新版 Release](https://github.com/xiyanzb/antigravity-quick-link-menu/releases/latest) · [功能一览](#核心功能) · [快速安装](#快速安装) · [问题反馈](#作者与反馈)
+[下载最新版 Release](https://github.com/xiyanzb/antigravity-quick-link-menu/releases/latest) · [功能一览](#核心功能) · [4 套布局](#4-套可切换布局与内置看图框) · [快速安装](#快速安装) · [问题反馈](#作者与反馈)
 
 <br />
 
@@ -27,8 +27,24 @@
 
 **Quick Link Menu** 为 Antigravity 提供内嵌于对话流与侧边栏的快捷操作卡片：
 - **右键智能识别类型**：一键将真实图片或文件本体写入 Windows 剪贴板，切到微信、QQ、桌面或文件夹直接 `Ctrl+V` 发送/粘贴；也能一键在资源管理器中精准定位并高亮选中文件。
-- **双主题切换**：默认采用清爽浅色卡片，点击右上角按钮即可一键切换深色卡片。
+- **内置原生看图框 + 4 套可切换布局**：图片列表直接显示真实缩略图，单击即在卡片内打开高清看图器（支持缩放、平移、多图切换与一键复制），并支持在 **A / B / C / D 四套完整卡片布局**间实时切换并记住偏好。
+- **双主题切换**：支持浅色 / 深色一键切换，与 4 套布局自由组合。
 - **自动防遗漏机制**：内置规则与 `Stop Hook` 自动检测，回复包含文件或网址时自动附带快捷卡片。
+
+---
+
+## 4 套可切换布局与内置看图框
+
+点击卡片右上角的 **「样式 A」** 按钮即可实时切换整套布局（自动保存偏好，下次新卡片沿用）：
+
+| 布局 | 形态说明 | 适用场景 |
+| :--- | :--- | :--- |
+| **样式 A（默认）** | 统一列表 + 图片真实小缩略图 + 行尾「预览」按钮，点图弹出内置高清看图框 | 兼顾紧凑与直观，日常通用首选 |
+| **样式 B** | 上图下表分区排版：上方横向大缩略图画廊，下方文件与链接列表（无图自动收起） | 一次生成多张图片并夹杂文件/链接时最清爽 |
+| **样式 C** | 列表行内直接展开看图：点击图片在当前行下方平滑展开预览框与操作条 | 需要一边看图一边对照上下其他文件时 |
+| **样式 D** | 左右分栏看图：左侧混排列表，右侧固定实时大图预览窗（无图自动退回单栏） | 宽屏连续翻看多张生成图 |
+
+**内置原生看图框能力**：鼠标滚轮缩放（50%–400%）、双击切换缩放、放大后拖拽平移、`← / →` 切换多图、`Esc` 返回列表，以及一键「复制图片」「定位文件」「系统打开」。
 
 ---
 
@@ -38,7 +54,7 @@
 
 | 文件 / 链接类型 | 常见扩展名 | 右键弹出菜单 |
 | :--- | :--- | :--- |
-| **图片** | `.png` `.jpg` `.jpeg` `.webp` `.gif` `.bmp` | **复制图片**（同时写入位图与文件，支持直接 `Ctrl+V` 贴图发送） · 复制路径 · 定位到文件当前位置 · 打开文件 |
+| **图片** | `.png` `.jpg` `.jpeg` `.webp` `.gif` `.bmp` | **内置看图** · **复制图片**（同时写入位图与文件，支持直接 `Ctrl+V` 贴图发送） · 复制路径 · 定位到文件当前位置 · 系统打开 |
 | **APK** | `.apk` `.aab` `.xapk` | **复制 APK**（复制真实文件本体，可直接 `Ctrl+V` 发送） · 复制路径 · 定位到文件当前位置 · 打开文件 |
 | **视频** | `.mp4` `.mov` `.mkv` `.avi` `.webm` | **复制视频** · 复制路径 · 定位到文件当前位置 · 打开文件 |
 | **程序 / 安装包** | `.exe` `.msi` `.bat` `.ps1` | **复制程序 / 复制安装包** · 复制路径 · 定位到文件当前位置 · 打开文件 |
@@ -47,7 +63,8 @@
 | **网页链接** | `http://` `https://` | **复制链接** · **用浏览器打开** |
 
 ### 2. 左键单击
-- **本地文件**：调用 Windows 默认关联程序打开（文件夹则在资源管理器中打开）。
+- **图片**：按当前所选布局打开内置原生看图框 / 展开行内预览 / 切换右侧预览窗。
+- **其他本地文件**：调用 Windows 默认关联程序打开（文件夹则在资源管理器中打开）。
 - **网页链接**：使用系统默认浏览器打开。
 
 ### 3. 对话卡片 + 侧边栏历史面板
@@ -67,9 +84,9 @@
 
 ### 方式一：下载 Release 一键安装（推荐）
 
-1. 前往 [**Releases 页面**](https://github.com/xiyanzb/antigravity-quick-link-menu/releases/latest) 下载 `quick-link-menu-v1.1.1.zip`；
+1. 前往 [**Releases 页面**](https://github.com/xiyanzb/antigravity-quick-link-menu/releases/latest) 下载 `quick-link-menu-v1.2.0.zip`；
 2. 将压缩包完整解压到任意目录；
-3. 双击运行 **`一键安装.bat`**（自动检测本机 Node.js 并将插件安装至 `%USERPROFILE%\.gemini\config\plugins\quick-link-menu\`）；
+3. 双击运行 **`一键安装.bat`**（自动检测本机 Node.js 并将插件安装至 `%USERPROFILE%\.gemini\config\plugins\quick-link-menu\`，支持直接覆盖升级旧版）；
 4. **无需重启 Antigravity**，新开对话或下一轮消息中自动生效。
 
 ### 方式二：手动安装
@@ -84,7 +101,7 @@
 
 ### 方式三：交给 Antigravity 自动安装（最省心）
 
-如果不熟悉手动解压或路径配置，下载好 `quick-link-menu-v1.1.1.zip` 后，直接将压缩包拖入 Antigravity 对话框（或把文件路径发给它），附上一句话即可：
+如果不熟悉手动解压或路径配置，下载好 `quick-link-menu-v1.2.0.zip` 后，直接将压缩包拖入 Antigravity 对话框（或把文件路径发给它），附上一句话即可：
 
 > 「请帮我解压并安装这个 Antigravity 插件压缩包。」
 
