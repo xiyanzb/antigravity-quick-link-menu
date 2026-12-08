@@ -6,7 +6,7 @@
 
 **Windows 版 Antigravity 快捷文件与链接右键卡片插件**
 
-[![Version](https://img.shields.io/badge/Version-v1.1.0-2563EB?style=flat-square)](https://github.com/xiyanzb/antigravity-quick-link-menu/releases)
+[![Version](https://img.shields.io/badge/Version-v1.1.1-2563EB?style=flat-square)](https://github.com/xiyanzb/antigravity-quick-link-menu/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0EA5E9?style=flat-square)](#环境要求)
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-16A34A?style=flat-square)](https://nodejs.org/)
 [![Antigravity](https://img.shields.io/badge/Antigravity-Plugin%20%2B%20MCP%20App-6366F1?style=flat-square)](#快速安装)
@@ -67,7 +67,7 @@
 
 ### 方式一：下载 Release 一键安装（推荐）
 
-1. 前往 [**Releases 页面**](https://github.com/xiyanzb/antigravity-quick-link-menu/releases/latest) 下载 `quick-link-menu-v1.1.0.zip`；
+1. 前往 [**Releases 页面**](https://github.com/xiyanzb/antigravity-quick-link-menu/releases/latest) 下载 `quick-link-menu-v1.1.1.zip`；
 2. 将压缩包完整解压到任意目录；
 3. 双击运行 **`一键安装.bat`**（自动检测本机 Node.js 并将插件安装至 `%USERPROFILE%\.gemini\config\plugins\quick-link-menu\`）；
 4. **无需重启 Antigravity**，新开对话或下一轮消息中自动生效。
@@ -84,7 +84,7 @@
 
 ### 方式三：交给 Antigravity 自动安装（最省心）
 
-如果不熟悉手动解压或路径配置，下载好 `quick-link-menu-v1.1.0.zip` 后，直接将压缩包拖入 Antigravity 对话框（或把文件路径发给它），附上一句话即可：
+如果不熟悉手动解压或路径配置，下载好 `quick-link-menu-v1.1.1.zip` 后，直接将压缩包拖入 Antigravity 对话框（或把文件路径发给它），附上一句话即可：
 
 > 「请帮我解压并安装这个 Antigravity 插件压缩包。」
 
