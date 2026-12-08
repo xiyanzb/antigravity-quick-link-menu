@@ -82,6 +82,14 @@
 
 > 提示：在 Windows 文件资源管理器地址栏直接粘贴 `%USERPROFILE%\.gemini\config\plugins` 回车即可直达插件目录。
 
+### 方式三：交给 Antigravity 自动安装（最省心）
+
+如果不熟悉手动解压或路径配置，下载好 `quick-link-menu-v1.1.0.zip` 后，直接将压缩包拖入 Antigravity 对话框（或把文件路径发给它），附上一句话即可：
+
+> 「请帮我解压并安装这个 Antigravity 插件压缩包。」
+
+Antigravity 会自动完成解压、检测本机 Node.js 环境并部署到插件目录，全程无需手动操作，下一轮对话即可生效。
+
 ### 关闭与卸载
 
 在 Antigravity 的 **Skills & Customizations（插件管理）** 页面中即可一键关闭或卸载；也可以直接删除 `%USERPROFILE%\.gemini\config\plugins\quick-link-menu` 文件夹。
